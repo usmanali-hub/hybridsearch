@@ -1,0 +1,194 @@
+[
+  {
+    "id": "D01",
+    "text": "How do I download a PDF invoice for last month's payment?",
+    "gold": [
+      "invoices-download"
+    ],
+    "type": "lexical"
+  },
+  {
+    "id": "D02",
+    "text": "What is the refund policy for annual plans?",
+    "gold": [
+      "refund-policy"
+    ],
+    "type": "lexical"
+  },
+  {
+    "id": "D03",
+    "text": "How do I reset my password if the reset link expired?",
+    "gold": [
+      "reset-password"
+    ],
+    "type": "lexical"
+  },
+  {
+    "id": "D04",
+    "text": "How do I enable two-factor authentication with an authenticator app?",
+    "gold": [
+      "two-factor"
+    ],
+    "type": "lexical"
+  },
+  {
+    "id": "D05",
+    "text": "What are the API rate limits and what happens with HTTP 429?",
+    "gold": [
+      "api-rate-limits"
+    ],
+    "type": "lexical"
+  },
+  {
+    "id": "D06",
+    "text": "How long does shipping and delivery take for an order?",
+    "gold": [
+      "shipping-delivery"
+    ],
+    "type": "lexical"
+  },
+  {
+    "id": "D07",
+    "text": "How do I import records from a CSV file?",
+    "gold": [
+      "import-csv"
+    ],
+    "type": "lexical"
+  },
+  {
+    "id": "D08",
+    "text": "What roles and permissions do owners, admins and members have?",
+    "gold": [
+      "roles-permissions"
+    ],
+    "type": "lexical"
+  },
+  {
+    "id": "D09",
+    "text": "How do webhooks retry failed deliveries?",
+    "gold": [
+      "webhooks"
+    ],
+    "type": "lexical"
+  },
+  {
+    "id": "D10",
+    "text": "What does the hardware warranty cover?",
+    "gold": [
+      "warranty"
+    ],
+    "type": "lexical"
+  },
+  {
+    "id": "D11",
+    "text": "How do I cancel my subscription?",
+    "gold": [
+      "cancel-subscription"
+    ],
+    "type": "lexical"
+  },
+  {
+    "id": "D12",
+    "text": "How do I invite team members by email?",
+    "gold": [
+      "invite-members"
+    ],
+    "type": "lexical"
+  },
+  {
+    "id": "D13",
+    "text": "I forgot the secret I use to sign in and I am locked out of my account",
+    "gold": [
+      "reset-password"
+    ],
+    "type": "paraphrase"
+  },
+  {
+    "id": "D14",
+    "text": "My card was declined and now the workspace is read-only, what happens next?",
+    "gold": [
+      "failed-payment"
+    ],
+    "type": "paraphrase"
+  },
+  {
+    "id": "D15",
+    "text": "Someone left the company, how do I block their access but keep their work?",
+    "gold": [
+      "member-deactivation"
+    ],
+    "type": "paraphrase"
+  },
+  {
+    "id": "D16",
+    "text": "I need proof of payment for our accountant for last month",
+    "gold": [
+      "invoices-download"
+    ],
+    "type": "paraphrase"
+  },
+  {
+    "id": "D17",
+    "text": "Can people outside the company see one project without a paid seat?",
+    "gold": [
+      "guest-access"
+    ],
+    "type": "paraphrase"
+  },
+  {
+    "id": "D18",
+    "text": "My device stopped working because of a factory fault, will you fix it for free?",
+    "gold": [
+      "warranty"
+    ],
+    "type": "paraphrase"
+  },
+  {
+    "id": "D19",
+    "text": "How long does the charge last before I need to plug the device in again?",
+    "gold": [
+      "battery-life"
+    ],
+    "type": "paraphrase"
+  },
+  {
+    "id": "D20",
+    "text": "We just signed up, what are the first setup steps for our team?",
+    "gold": [
+      "onboarding-checklist"
+    ],
+    "type": "paraphrase"
+  },
+  {
+    "id": "D21",
+    "text": "I want a copy of everything in the workspace to take elsewhere",
+    "gold": [
+      "export-data"
+    ],
+    "type": "paraphrase"
+  },
+  {
+    "id": "D22",
+    "text": "How do I stop getting so many email alerts about project activity?",
+    "gold": [
+      "notification-settings"
+    ],
+    "type": "paraphrase"
+  },
+  {
+    "id": "D23",
+    "text": "Our security team wants proof you passed an independent audit",
+    "gold": [
+      "security-compliance"
+    ],
+    "type": "paraphrase"
+  },
+  {
+    "id": "D24",
+    "text": "I lost my laptop, how do I sign it out remotely?",
+    "gold": [
+      "active-sessions"
+    ],
+    "type": "paraphrase"
+  }
+]

@@ -1,0 +1,322 @@
+[
+  {
+    "id": "invoices-download",
+    "title": "Download invoices",
+    "text": "Workspace owners can download PDF invoices from Billing settings for any past payment. Each invoice shows the amount charged, the billing period, taxes, and the payment method used. Invoices are also emailed to the billing contact after every successful charge."
+  },
+  {
+    "id": "refund-policy",
+    "title": "Refund policy",
+    "text": "Monthly plans can be refunded within 14 days of the charge if the workspace was not used. Annual plans are refunded pro rata for unused months after the first 30 days. Refunds go back to the original payment method within 5 to 10 business days."
+  },
+  {
+    "id": "payment-methods",
+    "title": "Accepted payment methods",
+    "text": "We accept Visa, Mastercard, and American Express credit and debit cards. Annual plans can also be paid by bank transfer or ACH. Update the card on file from Billing settings; the new card is charged at the next renewal."
+  },
+  {
+    "id": "failed-payment",
+    "title": "Failed payment and dunning",
+    "text": "If a payment fails, we retry the card three times over seven days and email the workspace owner each time. After the final failed retry the workspace becomes read-only until a valid payment method is added. Updating the card immediately triggers a new charge attempt."
+  },
+  {
+    "id": "subscription-pricing",
+    "title": "Plans and pricing",
+    "text": "The Starter plan is 8 dollars per user per month, Growth is 15 dollars, and Enterprise pricing is custom. Paying yearly saves 20 percent compared with monthly billing. Guests and view-only members are free on every plan."
+  },
+  {
+    "id": "proration-upgrade",
+    "title": "Upgrading and proration",
+    "text": "When you upgrade mid-cycle, the price difference is prorated for the remaining days in the billing period and charged immediately. Downgrades take effect at the next renewal and are not prorated. Seat additions are also prorated; seat removals credit the next invoice."
+  },
+  {
+    "id": "taxes-vat",
+    "title": "Taxes and VAT",
+    "text": "Prices exclude taxes. VAT is added for customers in the EU and UK unless a valid VAT number is provided in Billing settings. US customers may see sales tax depending on the state of the billing address. Tax amounts appear as a separate line on the invoice."
+  },
+  {
+    "id": "cancel-subscription",
+    "title": "Cancel your subscription",
+    "text": "Workspace owners can cancel the subscription from Billing settings at any time. Access continues until the end of the paid period, then the workspace switches to the free plan. Cancelling does not delete workspace data; export your data before the period ends if you plan to leave."
+  },
+  {
+    "id": "reset-password",
+    "title": "Reset your password",
+    "text": "If you forgot your password, use the forgot password link on the sign-in page and we will email a reset link. The reset link expires after one hour and can be used once. If the email does not arrive, check spam and confirm you used the address tied to your account."
+  },
+  {
+    "id": "two-factor",
+    "title": "Two-factor authentication",
+    "text": "Enable two-factor authentication from Security settings using an authenticator app or a hardware security key. After enabling, sign-in requires your password plus a six-digit code. Save the backup recovery codes somewhere safe in case you lose your device."
+  },
+  {
+    "id": "sso-saml",
+    "title": "Single sign-on with SAML",
+    "text": "Enterprise workspaces can configure SAML single sign-on with Okta, Azure AD, or Google Workspace. Once SSO is enforced, members sign in through the identity provider and password sign-in is disabled. The workspace owner keeps a break-glass password login for emergencies."
+  },
+  {
+    "id": "change-email",
+    "title": "Change your email address",
+    "text": "Change the email address on your account from Profile settings. We send a confirmation link to the new address and a notice to the old one. Your sign-in email changes only after you click the confirmation link."
+  },
+  {
+    "id": "delete-account",
+    "title": "Delete your account",
+    "text": "Deleting your account removes your profile, personal files, and sign-in access permanently after a 30-day grace period. Workspaces you own must be transferred or deleted first. Account deletion cannot be undone once the grace period ends."
+  },
+  {
+    "id": "active-sessions",
+    "title": "Active sessions and devices",
+    "text": "Security settings list every active session with its device, location, and last activity time. You can sign out any session remotely, which is useful if a laptop is lost or stolen. Changing your password signs out all other sessions."
+  },
+  {
+    "id": "api-keys",
+    "title": "API keys",
+    "text": "Create personal API keys from Developer settings to authenticate API requests. Each key can be scoped to read-only or read-write access and revoked at any time. Keys are shown once at creation; store them in a secrets manager, never in source code."
+  },
+  {
+    "id": "audit-log",
+    "title": "Audit log",
+    "text": "The audit log records security-relevant events: sign-ins, permission changes, exports, and billing changes. Enterprise admins can filter the log by actor and event type and export it as CSV. Audit events are retained for one year."
+  },
+  {
+    "id": "invite-members",
+    "title": "Invite team members",
+    "text": "Admins can invite members by email from Workspace settings or share an invite link. Invited members join with the default member role unless an admin assigns another role. Pending invitations can be resent or revoked before they are accepted."
+  },
+  {
+    "id": "roles-permissions",
+    "title": "Roles and permissions",
+    "text": "Workspaces have three built-in roles: owner, admin, and member. Owners control billing and deletion, admins manage members and settings, and members create and edit content. Only owners can promote another member to owner."
+  },
+  {
+    "id": "guest-access",
+    "title": "Guest access",
+    "text": "Guests can be invited to individual projects without a paid seat. Guests see only the projects shared with them and cannot browse the workspace directory. Admins can disable guest invitations entirely in Workspace settings."
+  },
+  {
+    "id": "workspace-transfer",
+    "title": "Transfer workspace ownership",
+    "text": "The current owner can transfer ownership to another admin from Workspace settings. The new owner receives billing responsibility and full control immediately. Transferring ownership does not change member access or content."
+  },
+  {
+    "id": "teams-groups",
+    "title": "Teams and groups",
+    "text": "Organize members into teams to share projects with a whole group at once. Adding a member to a team grants them access to every project shared with that team. Teams can be nested under departments on the Enterprise plan."
+  },
+  {
+    "id": "member-deactivation",
+    "title": "Deactivate a member",
+    "text": "Admins can deactivate a member who leaves the company; deactivation blocks sign-in and frees the paid seat. The member's content stays in the workspace and can be reassigned. Deactivated members can be reactivated later with their history intact."
+  },
+  {
+    "id": "directory-sync",
+    "title": "Directory sync with SCIM",
+    "text": "Enterprise workspaces can sync users and groups from their identity provider using SCIM. Provisioning creates accounts automatically when employees join, and deprovisioning deactivates them when they leave. SCIM sync runs every 40 minutes or on demand."
+  },
+  {
+    "id": "notification-settings",
+    "title": "Notification preferences",
+    "text": "Choose which events trigger email, push, or in-app notifications from Notification settings. Mentions and assignments can notify immediately, while digests batch activity into a daily summary. Mute a project to stop its notifications without leaving it."
+  },
+  {
+    "id": "import-csv",
+    "title": "Import data from CSV",
+    "text": "Import records from a CSV file using the import wizard; map each column to a field before confirming. Imports up to 50,000 rows run in the background and email you when finished. Duplicate rows can be skipped, merged, or imported as new records."
+  },
+  {
+    "id": "export-data",
+    "title": "Export your data",
+    "text": "Export projects, records, and files as CSV or JSON from Workspace settings. Large exports are prepared in the background and delivered as a download link that expires after 72 hours. Only admins can export the full workspace."
+  },
+  {
+    "id": "backups",
+    "title": "Backups and restore",
+    "text": "We back up workspace data daily and keep backups for 35 days. Enterprise customers can request a point-in-time restore to any hour in the last seven days. Restores replace current data, so export first if you need both versions."
+  },
+  {
+    "id": "data-retention",
+    "title": "Data retention",
+    "text": "Deleted items stay in the trash for 30 days before permanent deletion. Admins can set longer retention for audit logs and file versions on Enterprise plans. Retention policies apply to backups after the backup window expires."
+  },
+  {
+    "id": "file-attachments",
+    "title": "File attachments",
+    "text": "Attach files up to 100 MB each to records and comments; Enterprise workspaces allow 1 GB attachments. Common formats preview in the browser without downloading. Attachment storage counts toward the workspace storage quota."
+  },
+  {
+    "id": "storage-quota",
+    "title": "Storage quota",
+    "text": "Each paid seat includes 10 GB of file storage, pooled across the workspace. When the quota is full, new uploads are blocked but existing files remain accessible. Buy additional storage blocks from Billing settings or delete large attachments."
+  },
+  {
+    "id": "migration-guide",
+    "title": "Migrate from another tool",
+    "text": "Our migration tool imports projects, tasks, and users from spreadsheets and competing tools. Run a trial migration into a sandbox workspace first to check field mapping. Most migrations finish within a day; support can review large or complex moves."
+  },
+  {
+    "id": "offline-mode",
+    "title": "Offline mode",
+    "text": "The desktop and mobile apps cache recent projects so you can keep working without a connection. Changes made offline sync automatically when you reconnect, and conflicts keep both versions. Offline cache can be cleared from app settings."
+  },
+  {
+    "id": "webhooks",
+    "title": "Webhooks",
+    "text": "Webhooks send an HTTP POST to your server when records are created, updated, or deleted. Each delivery is signed so you can verify it came from us. Failed deliveries retry with exponential backoff for 24 hours, and delivery logs show response codes."
+  },
+  {
+    "id": "api-rate-limits",
+    "title": "API rate limits",
+    "text": "The API allows 600 requests per minute per workspace on paid plans. Exceeding the limit returns HTTP 429 with a Retry-After header. Bulk endpoints count as one request and are the fastest way to move large datasets."
+  },
+  {
+    "id": "slack-integration",
+    "title": "Slack integration",
+    "text": "Connect Slack to receive project notifications in a channel and create records from messages. Use the slash command in any channel to file a task without leaving Slack. Admins choose which projects post to which channels."
+  },
+  {
+    "id": "automation-integration",
+    "title": "Automation with Zapier and Make",
+    "text": "Connect thousands of apps through Zapier or Make to automate repetitive work. Popular automations create records from form submissions and post summaries to chat. Automations run under the account that created them, so use a service account."
+  },
+  {
+    "id": "oauth-apps",
+    "title": "OAuth apps",
+    "text": "Third-party apps connect through OAuth and request only the scopes they need. Review and revoke connected apps from Security settings at any time. Building your own app requires registering it in Developer settings to get a client id and secret."
+  },
+  {
+    "id": "api-versioning",
+    "title": "API versioning",
+    "text": "The API is versioned by date; pin a version in the request header to avoid breaking changes. Deprecated versions keep working for at least 12 months after a replacement ships. The changelog lists every change with migration notes."
+  },
+  {
+    "id": "sdk-libraries",
+    "title": "SDKs and client libraries",
+    "text": "Official client libraries are available for Python, JavaScript, Go, and Ruby. The SDKs handle authentication, pagination, and retries with backoff. Community libraries for other languages are listed in the developer docs."
+  },
+  {
+    "id": "ip-allowlist",
+    "title": "IP allowlist",
+    "text": "Enterprise admins can restrict sign-in and API access to approved IP addresses or ranges. Requests from outside the allowlist are blocked and logged in the audit log. Add your VPN egress addresses before enforcing the list to avoid locking out the team."
+  },
+  {
+    "id": "onboarding-checklist",
+    "title": "Getting started checklist",
+    "text": "New workspaces start with a setup checklist: invite your team, create a first project, and import existing data. Sample projects show example workflows you can copy or delete. The checklist can be reopened from the Help menu at any time."
+  },
+  {
+    "id": "keyboard-shortcuts",
+    "title": "Keyboard shortcuts",
+    "text": "Press the question mark key anywhere to see all keyboard shortcuts. Quick search opens with Ctrl-K, and most actions have single-key shortcuts when no text field is focused. Shortcuts can be disabled in accessibility settings."
+  },
+  {
+    "id": "mobile-app",
+    "title": "Mobile apps",
+    "text": "Native apps for iOS and Android support viewing, editing, comments, and push notifications. The mobile app syncs offline changes when the connection returns. Biometric unlock with Face ID or fingerprint can protect the app."
+  },
+  {
+    "id": "search-filters",
+    "title": "Search and filters",
+    "text": "Workspace search matches titles, descriptions, and comments, and filters narrow results by owner, date, and project. Saved filters become smart lists that update automatically. Search respects permissions: you only find content you can access."
+  },
+  {
+    "id": "templates",
+    "title": "Project templates",
+    "text": "Start from a template for common workflows like product launches, hiring pipelines, and content calendars. Save any project as a template for your workspace to reuse its structure. Templates copy fields and views but not records or members."
+  },
+  {
+    "id": "version-history",
+    "title": "Version history",
+    "text": "Every record keeps a version history of edits with author and timestamp. Restore an earlier version to undo accidental changes; restoring creates a new version rather than deleting history. File attachments keep their own version list."
+  },
+  {
+    "id": "accessibility",
+    "title": "Accessibility",
+    "text": "The product supports screen readers, full keyboard navigation, and high-contrast themes. We publish a VPAT describing conformance with WCAG 2.1 AA. Report accessibility barriers to support and we prioritize fixes."
+  },
+  {
+    "id": "custom-fields",
+    "title": "Custom fields",
+    "text": "Add custom fields such as dropdowns, dates, numbers, and people pickers to any project. Required fields block completion until filled, which keeps records consistent. Field changes apply to existing records immediately."
+  },
+  {
+    "id": "warranty",
+    "title": "Hardware warranty",
+    "text": "Devices include a two-year warranty covering manufacturing defects and battery failure. Accidental damage is covered only with the optional protection plan. Warranty claims start from the device page; we ship a replacement before receiving the faulty unit."
+  },
+  {
+    "id": "shipping-delivery",
+    "title": "Shipping and delivery",
+    "text": "Orders ship within two business days and arrive in three to five business days with standard delivery. Express shipping is available at checkout for an additional fee. Tracking details are emailed when the order leaves the warehouse."
+  },
+  {
+    "id": "returns-hardware",
+    "title": "Returns and exchanges",
+    "text": "Unused devices can be returned within 30 days for a full refund of the purchase price. Start a return from the order page to print a prepaid shipping label. Exchanges for a different model ship once the returned device is scanned by the carrier."
+  },
+  {
+    "id": "device-setup",
+    "title": "Device setup",
+    "text": "Charge the device fully, then hold the power button for three seconds to start first-time setup. Pair it with the mobile app over Bluetooth and follow the guided configuration. Firmware updates install automatically during setup if available."
+  },
+  {
+    "id": "firmware-update",
+    "title": "Firmware updates",
+    "text": "Firmware updates add features and fix security issues; devices check weekly and install overnight while charging. You can also start an update manually from device settings. Do not power off the device while an update is installing."
+  },
+  {
+    "id": "battery-life",
+    "title": "Battery and charging",
+    "text": "The battery lasts up to 14 days on a single charge with typical use. A full charge takes about two hours over USB-C, and a 15-minute top-up adds two days of use. Battery health and cycle count are shown in device settings."
+  },
+  {
+    "id": "repair-service",
+    "title": "Repair service",
+    "text": "Out-of-warranty repairs are quoted before work begins, with a fixed price for screen and battery replacement. Mail-in repairs take five to seven business days after we receive the device. Your data is wiped during repair, so back up first."
+  },
+  {
+    "id": "trade-in",
+    "title": "Trade-in program",
+    "text": "Trade in an old device for credit toward a new one; the credit depends on model and condition. Answer a few questions online for an instant estimate, then mail the device with the prepaid label. Credit is applied when the device passes inspection."
+  },
+  {
+    "id": "privacy-policy",
+    "title": "Privacy policy",
+    "text": "Our privacy policy explains what personal data we collect, why we collect it, and how long we keep it. We never sell personal data. You can request a copy or deletion of your personal data from Privacy settings."
+  },
+  {
+    "id": "terms-of-service",
+    "title": "Terms of service",
+    "text": "The terms of service govern use of the product, including acceptable use, payment obligations, and liability limits. Material changes are announced 30 days before they take effect. Continued use after the effective date counts as acceptance."
+  },
+  {
+    "id": "sla-uptime",
+    "title": "Uptime SLA",
+    "text": "Enterprise plans include a 99.9 percent monthly uptime SLA with service credits if we miss it. Scheduled maintenance windows are announced a week ahead and excluded from the calculation. Current and historical status is published on the status page."
+  },
+  {
+    "id": "security-compliance",
+    "title": "Security and compliance",
+    "text": "We are SOC 2 Type II certified and encrypt data in transit with TLS and at rest with AES-256. Annual penetration tests are performed by an independent firm. Security documentation is available under NDA from the trust center."
+  },
+  {
+    "id": "subprocessors",
+    "title": "Subprocessors",
+    "text": "We publish the list of subprocessors that process customer data on our behalf, such as cloud hosting and email delivery providers. Customers can subscribe to notifications when the list changes. New subprocessors are announced 30 days before use."
+  },
+  {
+    "id": "dpa",
+    "title": "Data processing agreement",
+    "text": "Customers subject to GDPR can sign our data processing agreement from Legal settings. The DPA covers processing instructions, confidentiality, and assistance with data subject requests. A countersigned copy is emailed for your records."
+  },
+  {
+    "id": "cookie-policy",
+    "title": "Cookie policy",
+    "text": "We use essential cookies for sign-in and security, and optional analytics cookies that you can decline. Cookie preferences can be changed at any time from the footer link. Declining analytics cookies does not affect product functionality."
+  },
+  {
+    "id": "data-residency",
+    "title": "Data residency",
+    "text": "Enterprise workspaces can choose to store data in the US or EU region. The region is selected at workspace creation and cannot be changed later. Backups stay within the chosen region."
+  }
+]

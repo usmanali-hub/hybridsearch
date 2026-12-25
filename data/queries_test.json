@@ -1,0 +1,194 @@
+[
+  {
+    "id": "T01",
+    "text": "How is proration calculated when upgrading mid-cycle?",
+    "gold": [
+      "proration-upgrade"
+    ],
+    "type": "lexical"
+  },
+  {
+    "id": "T02",
+    "text": "How do I configure SAML single sign-on with Okta?",
+    "gold": [
+      "sso-saml"
+    ],
+    "type": "lexical"
+  },
+  {
+    "id": "T03",
+    "text": "How do I change the email address on my account?",
+    "gold": [
+      "change-email"
+    ],
+    "type": "lexical"
+  },
+  {
+    "id": "T04",
+    "text": "What payment methods do you accept, can I pay by bank transfer?",
+    "gold": [
+      "payment-methods"
+    ],
+    "type": "lexical"
+  },
+  {
+    "id": "T05",
+    "text": "How does the IP allowlist restrict API access?",
+    "gold": [
+      "ip-allowlist"
+    ],
+    "type": "lexical"
+  },
+  {
+    "id": "T06",
+    "text": "How do I connect Slack notifications to a channel?",
+    "gold": [
+      "slack-integration"
+    ],
+    "type": "lexical"
+  },
+  {
+    "id": "T07",
+    "text": "What is the storage quota per seat and what happens when it is full?",
+    "gold": [
+      "storage-quota"
+    ],
+    "type": "lexical"
+  },
+  {
+    "id": "T08",
+    "text": "How do I return an unused device within 30 days?",
+    "gold": [
+      "returns-hardware"
+    ],
+    "type": "lexical"
+  },
+  {
+    "id": "T09",
+    "text": "Where can I see the audit log of sign-ins and permission changes?",
+    "gold": [
+      "audit-log"
+    ],
+    "type": "lexical"
+  },
+  {
+    "id": "T10",
+    "text": "How do firmware updates install on the device?",
+    "gold": [
+      "firmware-update"
+    ],
+    "type": "lexical"
+  },
+  {
+    "id": "T11",
+    "text": "What uptime does the SLA guarantee and what credits apply?",
+    "gold": [
+      "sla-uptime"
+    ],
+    "type": "lexical"
+  },
+  {
+    "id": "T12",
+    "text": "How do I create and revoke API keys?",
+    "gold": [
+      "api-keys"
+    ],
+    "type": "lexical"
+  },
+  {
+    "id": "T13",
+    "text": "What do the different subscription tiers cost and is yearly cheaper?",
+    "gold": [
+      "subscription-pricing"
+    ],
+    "type": "paraphrase"
+  },
+  {
+    "id": "T14",
+    "text": "I want to permanently erase my profile and personal files",
+    "gold": [
+      "delete-account"
+    ],
+    "type": "paraphrase"
+  },
+  {
+    "id": "T15",
+    "text": "Can I keep working on the plane without internet and sync later?",
+    "gold": [
+      "offline-mode"
+    ],
+    "type": "paraphrase"
+  },
+  {
+    "id": "T16",
+    "text": "Someone accidentally overwrote a record, can I get the earlier version back?",
+    "gold": [
+      "version-history"
+    ],
+    "type": "paraphrase"
+  },
+  {
+    "id": "T17",
+    "text": "We need our data kept in Europe for legal reasons",
+    "gold": [
+      "data-residency"
+    ],
+    "type": "paraphrase"
+  },
+  {
+    "id": "T18",
+    "text": "How much credit do I get for sending back my old device?",
+    "gold": [
+      "trade-in"
+    ],
+    "type": "paraphrase"
+  },
+  {
+    "id": "T19",
+    "text": "New employees should get accounts automatically from our identity provider",
+    "gold": [
+      "directory-sync"
+    ],
+    "type": "paraphrase"
+  },
+  {
+    "id": "T20",
+    "text": "I need to add a dropdown and a date picker to track extra information",
+    "gold": [
+      "custom-fields"
+    ],
+    "type": "paraphrase"
+  },
+  {
+    "id": "T21",
+    "text": "Why was VAT added to our bill and how do we remove it?",
+    "gold": [
+      "taxes-vat"
+    ],
+    "type": "paraphrase"
+  },
+  {
+    "id": "T22",
+    "text": "The screen cracked and it is out of warranty, what will fixing it cost?",
+    "gold": [
+      "repair-service"
+    ],
+    "type": "paraphrase"
+  },
+  {
+    "id": "T23",
+    "text": "How do I find old comments by a specific person in a project?",
+    "gold": [
+      "search-filters"
+    ],
+    "type": "paraphrase"
+  },
+  {
+    "id": "T24",
+    "text": "Our lawyers need the agreement covering how you process personal data under GDPR",
+    "gold": [
+      "dpa"
+    ],
+    "type": "paraphrase"
+  }
+]
